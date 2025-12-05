@@ -1,0 +1,44 @@
+# Logs
+logs/
+*.log
+
+# Backups
+backups/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+env/
+.venv/
+
+# Node
+node_modules/
+
+# Docker
+.docker/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Checkpoint directories
+/tmp/checkpoint/
+
+# Secrets
+*.pem
+*.key
+secrets/
